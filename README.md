@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-- 最新版 APK：[PicoBrowser-1.4.apk](../../releases/latest)
+- 最新版 APK：[PicoBrowser-1.4.apk](https://github.com/xedxw/PicoBrowser/releases/latest)
 - 支持 Android 6.0 及以上（minSdk 23，targetSdk 33）
 
 ## 功能
